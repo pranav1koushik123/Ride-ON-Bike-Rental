@@ -1,0 +1,1042 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #0c0c0c;
+    --surface: #141414;
+    --surface-light: #1b1a18;
+    --gold: #d6a46c;
+    --gold-light: #f0c995;
+    --text: #f5f1eb;
+    --muted: #99938b;
+    --border: rgba(255, 255, 255, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+}
+
+.dashboard {
+    min-height: 100vh;
+    background:
+        radial-gradient(
+            circle at 15% 10%,
+            rgba(214, 164, 108, 0.055),
+            transparent 28%
+        ),
+        var(--bg);
+    overflow: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(12, 12, 12, 0.82);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.brand-mark {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: var(--gold);
+    color: #111;
+    font-family: "Outfit", sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    border-radius: 10px;
+}
+
+.brand-name,
+.footer-brand {
+    font-family: "Outfit", sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.brand-name span,
+.footer-brand span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.nav-links a,
+.nav-links button {
+    text-decoration: none;
+    background: none;
+    border: none;
+    color: #a7a19a;
+    font-size: 13px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links button:hover,
+.nav-links .nav-active {
+    color: var(--gold);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-button,
+.logout-button {
+    padding: 11px 19px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--text);
+    font-size: 12px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-button:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.logout-button {
+    background: var(--gold);
+    color: #111;
+    border-color: var(--gold);
+    font-weight: 700;
+}
+
+.logout-button:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+.logout-button span {
+    margin-left: 5px;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 610px;
+    padding: 75px 8% 35px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-eyebrow,
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.eyebrow-line {
+    width: 30px;
+    height: 1px;
+    background: var(--gold);
+}
+
+.hero h1 {
+    margin-top: 28px;
+    font-family: "Outfit", sans-serif;
+    font-size: clamp(55px, 7vw, 92px);
+    font-weight: 800;
+    line-height: 0.99;
+    letter-spacing: -4px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-text > p {
+    max-width: 480px;
+    margin-top: 25px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 35px;
+    padding: 16px 22px;
+    background: var(--gold);
+    color: #111;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+.hero-button span {
+    font-size: 19px;
+}
+
+.hero-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.hero-features div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #aaa39a;
+    font-size: 11px;
+}
+
+.feature-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+}
+
+.hero-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    pointer-events: none;
+}
+
+.hero-glow-one {
+    width: 350px;
+    height: 350px;
+    background: rgba(214, 164, 108, 0.12);
+    top: 5%;
+    right: 10%;
+}
+
+.hero-glow-two {
+    width: 200px;
+    height: 200px;
+    background: rgba(214, 164, 108, 0.06);
+    bottom: 0;
+    left: 20%;
+}
+
+/* Hero visual */
+
+.hero-visual {
+    min-height: 390px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.hero-circle {
+    position: absolute;
+    border: 1px solid rgba(214, 164, 108, 0.18);
+    border-radius: 50%;
+}
+
+.hero-circle-outer {
+    width: 340px;
+    height: 340px;
+}
+
+.hero-circle-inner {
+    width: 255px;
+    height: 255px;
+    border-style: dashed;
+    animation: rotateCircle 35s linear infinite;
+}
+
+@keyframes rotateCircle {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.hero-visual-content {
+    width: 230px;
+    height: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        145deg,
+        rgba(214, 164, 108, 0.16),
+        rgba(255, 255, 255, 0.015)
+    );
+    border: 1px solid rgba(214, 164, 108, 0.3);
+    border-radius: 50%;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 80px rgba(214, 164, 108, 0.08);
+}
+
+.hero-visual-content > span {
+    color: var(--muted);
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.hero-r-symbol {
+    margin: 5px 0;
+    color: var(--gold);
+    font-family: "Outfit", sans-serif;
+    font-size: 105px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.hero-visual-content strong {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero-visual-content small {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 7px;
+    letter-spacing: 1.5px;
+}
+
+.hero-visual-label {
+    position: absolute;
+    bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.hero-visual-label span:first-child {
+    color: var(--gold);
+    font-size: 16px;
+}
+
+.hero-visual-label div {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+}
+
+.hero-bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: #716b64;
+    font-size: 9px;
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 2;
+}
+
+/* ================= COLLECTION ================= */
+
+.collection {
+    max-width: 1440px;
+    margin: auto;
+    padding: 100px 8%;
+}
+
+.collection-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.collection-header h2 {
+    margin-top: 16px;
+    font-family: "Outfit", sans-serif;
+    font-size: clamp(34px, 4vw, 48px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+.collection-header h2 span {
+    color: var(--gold);
+}
+
+.collection-header p {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.collection-count {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.collection-count strong {
+    color: var(--gold);
+    font-family: "Outfit", sans-serif;
+    font-size: 48px;
+}
+
+.collection-count span {
+    color: var(--muted);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* ================= STATS ================= */
+
+.bike-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 48px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 22px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    backdrop-filter: blur(15px);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    border-color: rgba(214, 164, 108, 0.4);
+    background: rgba(214, 164, 108, 0.045);
+}
+
+.stat-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.available-icon {
+    background: rgba(74, 185, 123, 0.12);
+    color: #6cce99;
+}
+
+.booked-icon {
+    background: rgba(214, 164, 108, 0.12);
+    color: var(--gold);
+}
+
+.total-icon {
+    background: rgba(110, 143, 220, 0.12);
+    color: #91a9ec;
+}
+
+.stat-card div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.stat-card strong {
+    font-family: "Outfit", sans-serif;
+    font-size: 25px;
+}
+
+.stat-card div span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* ================= BIKE GRID ================= */
+
+.availability-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    color: #aaa39a;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.availability-dot {
+    width: 7px;
+    height: 7px;
+    background: #59c58c;
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(89, 197, 140, 0.5);
+}
+
+.bike-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.bike-card {
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.045),
+        rgba(255, 255, 255, 0.015)
+    );
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    backdrop-filter: blur(18px);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.bike-card:hover {
+    border-color: rgba(214, 164, 108, 0.4);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* Bike image */
+
+.bike-visual {
+    height: 205px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(214, 164, 108, 0.13),
+            transparent 65%
+        ),
+        #181715;
+    border-bottom: 1px solid var(--border);
+}
+
+.bike-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.bike-card:hover .bike-visual img {
+    transform: scale(1.06);
+}
+
+.bike-image-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.bike-image-placeholder span {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.bike-image-placeholder strong {
+    margin-top: 9px;
+    font-family: "Outfit", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.bike-image-placeholder small {
+    margin-top: 12px;
+    color: #77716a;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+.status-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 11px;
+    border-radius: 5px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    backdrop-filter: blur(10px);
+}
+
+.status-tag span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.status-available {
+    background: rgba(31, 102, 68, 0.85);
+    color: #a3edc4;
+}
+
+.status-available span {
+    background: #72e4a3;
+}
+
+.status-booked {
+    background: rgba(126, 65, 55, 0.85);
+    color: #ffb5a8;
+}
+
+.status-booked span {
+    background: #ff8876;
+}
+
+.bike-card-number {
+    position: absolute;
+    bottom: 12px;
+    right: 15px;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Bike information */
+
+.bike-info {
+    padding: 23px;
+}
+
+.bike-brand {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.bike-info h3 {
+    margin-top: 9px;
+    font-family: "Outfit", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.bike-description {
+    min-height: 42px;
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.bike-divider {
+    height: 1px;
+    margin: 20px 0;
+    background: var(--border);
+}
+
+.bike-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.price {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+}
+
+.price strong {
+    color: var(--gold);
+    font-family: "Outfit", sans-serif;
+    font-size: 26px;
+}
+
+.price span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.bike-number {
+    color: #99938b;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Book button */
+
+.book-now-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 23px;
+    padding: 15px 17px;
+    background: var(--gold);
+    color: #111;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.book-now-button:hover {
+    background: var(--gold-light);
+}
+
+.book-now-button span {
+    font-size: 18px;
+}
+
+.unavailable-button {
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.06);
+    color: #77716a;
+    cursor: not-allowed;
+}
+
+.unavailable-button:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* ================= STATES ================= */
+
+.dashboard-state {
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: var(--muted);
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.loading-spinner {
+    width: 35px;
+    height: 35px;
+    border: 3px solid rgba(214, 164, 108, 0.15);
+    border-top-color: var(--gold);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.error-state > span {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    color: #ff8e7d;
+    border: 1px solid #ff8e7d;
+    border-radius: 50%;
+}
+
+.error-state button {
+    padding: 10px 20px;
+    background: var(--gold);
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+
+.dashboard-footer {
+    padding: 45px 8% 25px;
+    border-top: 1px solid var(--border);
+    background: #090909;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding-bottom: 35px;
+}
+
+.footer-brand {
+    font-size: 30px;
+}
+
+.footer-top p {
+    color: #aaa39a;
+    font-family: "Outfit", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+.back-top-button {
+    padding: 12px 16px;
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid rgba(214, 164, 108, 0.4);
+    border-radius: 5px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.back-top-button:hover {
+    background: var(--gold);
+    color: #111;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+    color: #68625b;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1000px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .hero,
+    .collection {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .bike-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        min-height: 75px;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+        padding: 10px 0 3px;
+    }
+
+    .nav-right {
+        gap: 7px;
+    }
+
+    .profile-button,
+    .logout-button {
+        padding: 9px 11px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 65px 6% 25px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: clamp(55px, 13vw, 75px);
+        letter-spacing: -3px;
+    }
+
+    .hero-visual {
+        min-height: 330px;
+    }
+
+    .hero-circle-outer {
+        width: 285px;
+        height: 285px;
+    }
+
+    .hero-circle-inner {
+        width: 220px;
+        height: 220px;
+    }
+
+    .hero-visual-content {
+        width: 195px;
+        height: 195px;
+    }
+
+    .hero-r-symbol {
+        font-size: 85px;
+    }
+
+    .hero-bottom {
+        margin-top: 25px;
+        font-size: 8px;
+    }
+
+    .collection {
+        padding: 65px 6%;
+    }
+
+    .collection-header {
+        align-items: flex-start;
+    }
+
+    .collection-header h2 {
+        font-size: 35px;
+    }
+
+    .collection-count strong {
+        font-size: 35px;
+    }
+
+    .bike-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .bike-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .bike-visual {
+        height: 230px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width: 400px) {
+    .nav-links {
+        gap: 17px;
+    }
+
+    .nav-links a,
+    .nav-links button {
+        font-size: 11px;
+    }
+
+    .collection-header {
+        flex-direction: column;
+    }
+
+    .collection-count {
+        align-items: flex-start;
+    }
+
+    .hero-features {
+        gap: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

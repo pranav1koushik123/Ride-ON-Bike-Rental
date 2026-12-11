@@ -1,0 +1,400 @@
+
+.my-bookings-page {
+  min-height: 100vh;
+  padding: 100px 7% 60px;
+  background: #101114;
+  color: #ffffff;
+}
+
+.bookings-header {
+  margin-bottom: 40px;
+}
+
+.bookings-subtitle {
+  color: #c58b4b;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.bookings-header h1 {
+  font-size: 38px;
+  margin: 10px 0;
+}
+
+.bookings-header > p:last-child {
+  color: #a5a5a5;
+}
+
+.bookings-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(290px, 1fr)
+  );
+  gap: 25px;
+}
+
+.booking-card {
+  background: #1b1c21;
+  border: 1px solid #34353b;
+  border-radius: 18px;
+  padding: 25px;
+  transition: 0.3s ease;
+}
+
+.booking-card:hover {
+  transform: translateY(-5px);
+  border-color: #b77b3d;
+}
+
+.booking-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-label {
+  color: #999;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.booking-card-header h3 {
+  margin-top: 5px;
+}
+
+.booking-status {
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.booking-status.active {
+  background: #174d37;
+  color: #70e6a5;
+}
+
+.booking-status.completed {
+  background: #333b4c;
+  color: #b6c9f7;
+}
+
+.booking-bike-info {
+  margin: 30px 0 20px;
+}
+
+.booking-bike-info h2 {
+  font-size: 23px;
+}
+
+.booking-bike-info p {
+  color: #999;
+  margin-top: 5px;
+}
+
+.booking-details {
+  border-top: 1px solid #34353b;
+  padding-top: 20px;
+  display: grid;
+  gap: 18px;
+}
+
+.booking-details div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.booking-details span {
+  color: #999;
+  font-size: 13px;
+}
+
+.booking-details strong {
+  font-size: 13px;
+  text-align: right;
+}
+
+.complete-booking-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #c58b4b, #95602d);
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.complete-booking-btn:hover {
+  opacity: 0.85;
+}
+
+.complete-booking-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.completed-message {
+  margin-top: 25px;
+  padding: 13px;
+  text-align: center;
+  border-radius: 9px;
+  background: #263b32;
+  color: #83d6a7;
+}
+
+.booking-success,
+.booking-error {
+  padding: 14px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.booking-success {
+  background: #174d37;
+  color: #70e6a5;
+}
+
+.booking-error {
+  background: #512727;
+  color: #ffaaaa;
+}
+
+.empty-bookings,
+.bookings-loading {
+  text-align: center;
+  padding: 70px 20px;
+  color: #aaa;
+}
+
+.empty-bookings h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  .my-bookings-page {
+    padding: 85px 5% 40px;
+  }
+
+  .bookings-header h1 {
+    font-size: 30px;
+  }
+
+  .booking-card {
+    padding: 20px;
+  }
+
+  .booking-details div {
+    align-items: flex-start;
+  }
+}
+
+/* ================================
+   BOOKING REVIEW SECTION
+================================ */
+
+.booking-review-section {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.review-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.review-section-heading h3 {
+  color: #f4f0e9;
+  font-size: 17px;
+  margin: 0;
+}
+
+.review-section-heading span {
+  color: #c69b54;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.write-review-btn {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bd914b;
+  border-radius: 8px;
+  background: transparent;
+  color: #d9b36d;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.write-review-btn:hover {
+  background: #bd914b;
+  color: #171717;
+}
+
+.write-review-btn span {
+  margin-right: 8px;
+}
+
+/* Review Form */
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.review-form label {
+  color: #e8e1d5;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.rating-stars {
+  display: flex;
+  gap: 8px;
+}
+
+.rating-stars button {
+  border: none;
+  background: transparent;
+  font-size: 32px;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s;
+}
+
+.rating-stars button:hover {
+  transform: scale(1.15);
+}
+
+.star-selected {
+  color: #e6ad43;
+}
+
+.star-unselected {
+  color: #777;
+}
+
+.review-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  min-height: 100px;
+  padding: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.review-form textarea:focus {
+  border-color: #bd914b;
+}
+
+.review-form textarea::placeholder {
+  color: #888;
+}
+
+.review-form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.submit-review-btn,
+.cancel-review-btn {
+  padding: 11px 16px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-review-btn {
+  flex: 1;
+  background: #bd914b;
+  color: #171717;
+  border: 1px solid #bd914b;
+}
+
+.submit-review-btn:hover {
+  background: #d5ae70;
+}
+
+.submit-review-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancel-review-btn {
+  background: transparent;
+  color: #ccc;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cancel-review-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Existing Review */
+
+.existing-review {
+  padding: 15px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.review-stars {
+  color: #e6ad43;
+  font-size: 21px;
+  letter-spacing: 3px;
+  margin-bottom: 9px;
+}
+
+.existing-review p {
+  color: #e3ded5;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.existing-review small {
+  color: #999;
+  font-size: 11px;
+}
+
+.review-error {
+  color: #ff7777;
+  font-size: 12px;
+  margin: 0;
+}
+
+.review-success-message {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(65, 180, 115, 0.4);
+  border-radius: 8px;
+  color: #75d69c;
+  background: rgba(65, 180, 115, 0.08);
+  font-size: 14px;
+}

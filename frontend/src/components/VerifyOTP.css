@@ -1,0 +1,58 @@
+
+.otp-card {
+  max-width: 520px;
+}
+
+.otp-card .otp-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: rgba(214, 164, 108, 0.12);
+  border: 1px solid rgba(214, 164, 108, 0.3);
+  color: #e5b984;
+  font-size: 28px;
+}
+
+.otp-card .register-heading strong {
+  color: #e5b984;
+  overflow-wrap: anywhere;
+}
+
+.otp-card .register-field {
+  margin-top: 25px;
+}
+
+.otp-card .register-field input {
+  height: 60px;
+  text-align: center;
+  font-size: 24px;
+  letter-spacing: 10px;
+  font-weight: 700;
+}
+
+.otp-note {
+  margin-top: 20px;
+  color: #92979e;
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.otp-register-link {
+  display: block;
+  margin: 22px auto 0;
+  text-align: center;
+  color: #e4b47f;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.otp-register-link:hover {
+  color: #f0cda1;
+  text-decoration: underline;
+}

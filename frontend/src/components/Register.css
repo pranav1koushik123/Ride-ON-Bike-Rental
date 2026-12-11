@@ -1,0 +1,332 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+.register-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 20px;
+  background: #090b0e;
+  font-family: 'DM Sans', sans-serif;
+  position: relative;
+  overflow: hidden;
+  color: #f5f3ef;
+}
+
+.register-background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(214, 164, 108, 0.13), transparent 35%),
+    radial-gradient(circle at 85% 80%, rgba(214, 164, 108, 0.08), transparent 35%),
+    linear-gradient(135deg, #090b0e, #11151a 55%, #090b0e);
+  z-index: 0;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 760px;
+  padding: 42px;
+  position: relative;
+  z-index: 1;
+  border: 1px solid rgba(214, 164, 108, 0.2);
+  border-radius: 22px;
+  background: rgba(20, 24, 29, 0.88);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.45);
+}
+
+.register-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 35px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: 3px;
+  color: #f5f3ef;
+}
+
+.register-logo {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #e7bd8a, #b47b45);
+  color: #111;
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.register-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-subtitle {
+  color: #d6a46c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.register-heading h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #f5f3ef;
+}
+
+.register-heading > p:last-child {
+  color: #92979e;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.register-heading strong {
+  color: #e5b984;
+  word-break: break-word;
+}
+
+.register-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+
+.register-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 20px;
+}
+
+.register-field label {
+  color: #d7d9dc;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.register-field input {
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  border-radius: 9px;
+  border: 1px solid #30363e;
+  outline: none;
+  background: #11151a;
+  color: #f5f3ef;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+.register-field input::placeholder {
+  color: #666e77;
+}
+
+.register-field input:focus {
+  border-color: #d6a46c;
+  box-shadow: 0 0 0 3px rgba(214, 164, 108, 0.1);
+}
+
+.register-submit {
+  width: 100%;
+  height: 52px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #e7bd8a, #c38c55);
+  color: #17120d;
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s ease;
+}
+
+.register-submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(214, 164, 108, 0.2);
+  background: linear-gradient(135deg, #f0cda1, #d6a46c);
+}
+
+.register-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.register-submit span {
+  font-size: 20px;
+}
+
+.register-footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #92979e;
+  font-size: 13px;
+}
+
+.register-footer a {
+  color: #e4b47f;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.register-footer a:hover {
+  text-decoration: underline;
+}
+
+.register-message {
+  padding: 13px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 22px;
+  overflow-wrap: anywhere;
+}
+
+.error-message {
+  background: rgba(220, 65, 65, 0.1);
+  border: 1px solid rgba(220, 65, 65, 0.3);
+  color: #ff9292;
+}
+
+.success-message {
+  background: rgba(63, 170, 111, 0.1);
+  border: 1px solid rgba(63, 170, 111, 0.3);
+  color: #8ce0aa;
+}
+
+/* OTP verification */
+
+.otp-section {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.otp-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: rgba(214, 164, 108, 0.12);
+  border: 1px solid rgba(214, 164, 108, 0.3);
+  color: #e5b984;
+  font-size: 28px;
+}
+
+.otp-section .register-field {
+  margin-top: 25px;
+}
+
+.otp-section .register-field input {
+  height: 58px;
+  text-align: center;
+  font-size: 22px;
+  letter-spacing: 8px;
+  font-weight: 700;
+}
+
+.register-back {
+  display: block;
+  margin: 23px auto 0;
+  border: none;
+  background: transparent;
+  color: #d6a46c;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.register-back:hover {
+  color: #f0cda1;
+}
+
+/* Responsive design */
+
+@media (max-width: 650px) {
+  .register-card {
+    padding: 30px 22px;
+  }
+
+  .register-form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .register-heading h1 {
+    font-size: 29px;
+  }
+
+  .register-brand {
+    margin-bottom: 28px;
+  }
+}
+
+@media (max-width: 380px) {
+  .register-page {
+    padding: 20px 12px;
+  }
+
+  .register-card {
+    padding: 25px 17px;
+  }
+
+  .register-heading h1 {
+    font-size: 26px;
+  }
+}
+
+.resend-section {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.resend-section p {
+  color: #92979e;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.resend-button {
+  background: transparent;
+  border: none;
+  color: #e4b47f;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.resend-button:hover:not(:disabled) {
+  color: #f0cda1;
+  text-decoration: underline;
+}
+
+.resend-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
